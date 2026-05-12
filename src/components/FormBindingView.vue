@@ -2,10 +2,6 @@
 import { ref } from 'vue'
 
 const text = ref('')
-
-function onInput(e: Event) {
-  text.value = e.target?.value
-}
 </script>
 
 <template>
