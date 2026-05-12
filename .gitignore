@@ -42,3 +42,4 @@ __screenshots__/
 # Custom
 package-lock.json
 /.worktree/
+auto-gen-src/
